@@ -6,7 +6,7 @@
 <title>Зерно — кофейня и обжарка</title>
 <meta name="description" content="Кофейня «Зерно»: меню, свежеобжаренные зёрна, доставка и бронирование столиков.">
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <header>
@@ -23,7 +23,10 @@
     <p>Своя обжарка, свежая выпечка с утра и столики, за которыми не торопят.</p>
     <p class="row"><a class="btn" href="#booking">Заказать столик</a><a class="btn ghost" href="#menu">Смотреть меню</a></p>
   </div>
-  <div class="cup" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+  <div class="photo">
+    <span>Место для фото<br>(photo.jpg)</span>
+    <img src="photo.jpg" alt="Кофейня «Зерно»" onerror="this.remove()">
+  </div>
 </section>
 
 <section id="menu">
@@ -96,9 +99,9 @@
 </main>
 <footer>
   <div class="foot-nav"><a href="#menu">Меню</a><a href="#about">О нас</a><a href="#beans">Зёрна</a><a href="#delivery">Доставка</a><a href="#contacts">Контакты</a><a href="#booking">Заказать столик</a></div>
-  <p>© <span id="year"></span> Кофейня «Зерно»</p>
+  <a class="logo" href="#top">Зерно</a>
 </footer>
 <a id="cartbar" class="btn" href="#delivery" hidden></a>
-<script src="script.js?v=4"></script>
+<script src="script.js?v=5"></script>
 </body>
 </html>

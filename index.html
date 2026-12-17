@@ -6,7 +6,7 @@
 <title>Зерно — кофейня и обжарка</title>
 <meta name="description" content="Кофейня «Зерно»: меню, свежеобжаренные зёрна, доставка и бронирование столиков.">
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <header>
@@ -51,17 +51,18 @@
 <section id="delivery" class="split">
   <div>
     <h2>Доставка</h2>
-    <p><b>Когда:</b> ежедневно с 9:00 до 21:00, за 40–60 минут.</p>
-    <p><b>Где:</b> в радиусе 5 км от кофейни.</p>
-    <p><b>Сколько:</b> 3 €, бесплатно от 25 €. Минимальный заказ 10 €.</p>
-    <p><b>Оплата:</b> картой или наличными курьеру.</p>
+    <ol class="steps"><li>Добавьте блюда из <a href="#menu">меню</a> или <a href="#beans">зёрна</a></li><li>Проверьте заказ</li><li>Укажите, куда привезти</li></ol>
+    <p id="terms"></p>
+    <div class="box"><h3>Ваш заказ</h3><ul id="cart"></ul><div id="totals" aria-live="polite"></div></div>
   </div>
-  <form data-ok="Заказ отправлен. Перезвоним для подтверждения.">
+  <form id="orderForm" data-ok="Заказ отправлен. Перезвоним для подтверждения.">
     <label>Имя<input name="name" required autocomplete="name"></label>
     <label>Телефон<input name="phone" type="tel" required pattern="[0-9+()\- ]{7,}" autocomplete="tel"></label>
-    <label>Адрес<input name="address" required autocomplete="street-address"></label>
-    <label>Ваш заказ<textarea name="order" id="order" rows="3" required></textarea></label>
-    <button class="btn">Заказать доставку</button>
+    <label>Улица и дом<input name="address" required autocomplete="street-address"></label>
+    <label>Квартира, этаж, комментарий<input name="comment"></label>
+    <label>Ко скольки (пусто — как можно скорее)<input name="time" type="time" min="09:00" max="21:00"></label>
+    <label>Оплата курьеру<select name="payment"><option>Картой</option><option>Наличными</option></select></label>
+    <button class="btn" id="send">Оформить заказ</button>
     <output></output>
   </form>
 </section>
@@ -94,6 +95,7 @@
 </section>
 </main>
 <footer>© <span id="year"></span> Кофейня «Зерно»</footer>
-<script src="script.js?v=2"></script>
+<a id="cartbar" class="btn" href="#delivery" hidden></a>
+<script src="script.js?v=4"></script>
 </body>
 </html>

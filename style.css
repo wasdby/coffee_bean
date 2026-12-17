@@ -10,7 +10,9 @@ header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-betwee
 .logo{font-size:1.4rem;text-decoration:none}
 nav{display:flex;flex-wrap:wrap;align-items:center;gap:20px}nav a{text-decoration:none}
 #burger{display:none;width:44px;height:44px;background:none;border:1px solid #8886;border-radius:12px;color:inherit;font-size:1.5rem;cursor:pointer}
-html{-webkit-tap-highlight-color:transparent}
+*,*::before,*::after{-webkit-tap-highlight-color:rgba(0,0,0,0)}
+:focus:not(:focus-visible){outline:none}
+header,.hero,#tabs,.bean{-webkit-user-select:none;user-select:none}
 button,.btn,nav a{touch-action:manipulation;-webkit-user-select:none;user-select:none}
 .btn{display:inline-block;background:var(--accent);color:#1d1205;border:2px solid var(--accent);border-radius:99px;padding:10px 22px;font:600 1rem system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s}
 .btn:hover{transform:translateY(-2px)}.ghost{background:none;color:inherit}

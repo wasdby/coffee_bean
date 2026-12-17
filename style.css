@@ -62,5 +62,4 @@ section{padding-block:56px}
 select{font:inherit;width:100%;padding:11px 14px;border-radius:12px;border:1px solid #8888;background:var(--bg);color:var(--ink)}
 .btn:disabled{opacity:.5;cursor:not-allowed;transform:none}
 #cartbar{position:fixed;z-index:6;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));max-width:420px;margin:auto;text-align:center;box-shadow:0 10px 30px #0006}
-footer{padding-bottom:90px}
- 
+.foot-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 24px;margin-bottom:12px}.foot-nav a{padding:8px 0;text-decoration:none}

@@ -33,9 +33,11 @@ $('#beanList').onclick = e => {
 };
  
 const nav = $('#nav'), burger = $('#burger');
-const toggle = open => { nav.classList.toggle('open', open); burger.setAttribute('aria-expanded', open); };
+const toggle = open => { nav.classList.toggle('open', open); burger.setAttribute('aria-expanded', open); burger.textContent = open ? '✕' : '☰'; };
 burger.onclick = () => toggle(!nav.classList.contains('open'));
 nav.onclick = e => { if (e.target.closest('a')) toggle(false); };
+// Прячем ссылки в бургер только когда скрипт точно работает
+document.documentElement.classList.add('js');
  
 const now = new Date();
 $('[type=date]').min = new Date(now - now.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
